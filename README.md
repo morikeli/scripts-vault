@@ -1,7 +1,7 @@
 # Scripts vault
 
 ### Repo overview
-This is a repo that contains all Python scripts that have written when I began studying Python. GUI apps are also included in the repo.
+This is a repo that contains all Python scripts I wrote when I began studying Python. GUI apps are also included in the repo.
 
 ### Instructions
   - Install Python interpreter in your machine if Python is not installed in your machine. You can download the interpreter from [Python website](https://www.python.org)
